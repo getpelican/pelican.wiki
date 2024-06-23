@@ -225,5 +225,3 @@ __pelican()
 
 complete -F __pelican pelican
 ```
-
-.
