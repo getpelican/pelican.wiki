@@ -590,3 +590,13 @@ Add your site to the bottom of this list, highlighting any features that may ser
     * sitemap plugin
     * social cards and Twitter cards
     * comments powered by Isso Comments
+
+## Linuxtreff St. Gallen
+
+- Site: https://sg.linuxtreff.ch/
+- Source: https://github.com/PJaros/sg.linuxtreff.ch
+- Theme: Customized [Foundation-default-colours](https://github.com/getpelican/pelican-themes/tree/master/foundation-default-colours) → [Preview](https://pelicanthemes.com/foundation-default-colours/)
+- Features:
+  - Responsive site based on "Foundation 5"
+  - Embedded [OpenStreetMap](https://www.openstreetmap.org/) powered by [Leaflet](https://wiki.openstreetmap.org/wiki/Leaflet)
+  - Sticky footer (Footer is always at bottom of page, even on half-empty pages)
