@@ -344,7 +344,7 @@ Add your site to the bottom of this list, highlighting any features that may ser
 
 ## RoPython
 
-- Site: http://ropython.org
+- Site: ~~http://ropython.org~~ 
 - Source: https://github.com/RoPython/ropython-site
 - Theme: Custom
 - Features:
