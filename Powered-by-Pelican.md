@@ -370,7 +370,7 @@ Add your site to the bottom of this list, highlighting any features that may ser
 
 ## blog.henriquelopes.com.br
 
-- Site: http://blog.henriquelopes.com.br
+- Site: ~~http://blog.henriquelopes.com.br~~
 - Source: https://github.com/riquellopes/riquellopes.github.io
 - Theme: notmyidea
 
