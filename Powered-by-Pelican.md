@@ -323,7 +323,7 @@ Add your site to the bottom of this list, highlighting any features that may ser
 
 ## abr4xas.org
 
-- Site: http://blog.abr4xas.org/
+- Site: ~~http://blog.abr4xas.org/~~
 - Source: https://github.com/abr4xas/pblog
 - Theme: a modified version of [Casper](https://github.com/TryGhost/Casper)
 - Features:
