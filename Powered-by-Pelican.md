@@ -556,17 +556,6 @@ Add your site to the bottom of this list, highlighting any features that may ser
  - Theme: Modified version of [Pelican Hyde](https://github.com/elboulangero/pelican-hyde)
     * Vertical sidebar
 
-
-## We The Cooks Blog
-
-- Site: https://blog.wethecooks.com
-- Source: not released
-- Theme: Custom Theme
-- Features:
-    * Mailchimp Intrgrated
-    * Pagespeed 90+
-    * Integrated google analytics
-
 ## Ludochaordic
 
 - Site: https://chezsoi.org/lucas/blog/
