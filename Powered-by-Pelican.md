@@ -483,13 +483,6 @@ Add your site to the bottom of this list, highlighting any features that may ser
 
 - Site: https://vc.gg/blog/
 
-## PY Consutling
-
-- Site: http://fengxia.co/
-- Features:
-  - Materialize CSS
-  - Search page in Reatjs based on tipue_search plugin
-  - Pages demonstrating rendering Angular, ReactJS and reveal.js pages in Pelican also
 
 ## John Sobanski
  - Site: https://john.soban.ski
