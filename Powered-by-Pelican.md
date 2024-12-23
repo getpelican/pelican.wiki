@@ -556,15 +556,6 @@ Add your site to the bottom of this list, highlighting any features that may ser
  - Theme: Modified version of [Pelican Hyde](https://github.com/elboulangero/pelican-hyde)
     * Vertical sidebar
 
-## auxi.me
-
-- Site: https://auxi.me/
-- Source: not released
-- Theme: custom theme adapted from bootstrap template
-- Features:
-    * Continous deployment from Github through [Netlify](https://www.netlify.com/)
-    * Netlify form handling
-    * Integrated google analytics
 
 ## We The Cooks Blog
 
