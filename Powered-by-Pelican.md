@@ -185,7 +185,6 @@ Add your site to the bottom of this list, highlighting any features that may ser
     * Responsive design
     * disqus comments
 
-
 ## onCrash = Reboot();
 
 - Site: http://oncrashreboot.com/
@@ -365,8 +364,8 @@ Add your site to the bottom of this list, highlighting any features that may ser
  - Site: http://www.frogtoss.com/labs
  - Theme: Custom
  - Features:
-  * Compression and offsite imagery in case Notch links us
-  * A completely separate implementation from frogtoss.com
+   * Compression and offsite imagery in case Notch links us
+   * A completely separate implementation from frogtoss.com
 
 ## blog.henriquelopes.com.br
 
@@ -472,7 +471,6 @@ Add your site to the bottom of this list, highlighting any features that may ser
 
 - Site: https://vc.gg/blog/
 
-
 ## John Sobanski
  - Site: https://john.soban.ski
  - Source code: https://github.com/hatdropper1977/john.soban.ski
@@ -521,7 +519,6 @@ Add your site to the bottom of this list, highlighting any features that may ser
     - .htaccess file
     - humans.txt file
 
-
 ## tutorials.technology
 
 - Site: https://tutorials.technology/
@@ -531,7 +528,6 @@ Add your site to the bottom of this list, highlighting any features that may ser
     * Articles are stored in mongodb
     * CSS Grid theme
     * Custom Makefile 
-
 
 ## The No Title® Tech Blog
 
@@ -560,7 +556,7 @@ Add your site to the bottom of this list, highlighting any features that may ser
 
 - Site: https://chezsoi.org/lucas/blog/
 - Source: https://github.com/Lucas-C/ludochaordic
-- Theme: a fork of pelican-mg that supports isso comments, images lazy loading, pingback/webmention URLs and list of current book readings -> <https://github.com/Lucas-C/pelican-mg>
+- Theme: A fork of pelican-mg that supports isso comments, images lazy loading, pingback/webmention URLs and list of current book readings -> <https://github.com/Lucas-C/pelican-mg>
 - Features:
     * Uses `livereload` when editing articles to automatically reload browser tab upon file modification
     * in `publish` mode, a couple of plugins allow for [autopublishing articles on a Shaarli instance](https://github.com/getpelican/pelican-plugins/tree/master/shaarli_poster), and [sending pingbacks & webmentions](https://github.com/pelican-plugins/linkbacks/)
@@ -586,10 +582,10 @@ Add your site to the bottom of this list, highlighting any features that may ser
 - Site: https://csrlabs.io
 - Theme: custom
 - Features:
-    * responsive site based on bootstrap
-    * sitemap plugin
-    * social cards and Twitter cards
-    * comments powered by Isso Comments
+    * Responsive site based on bootstrap
+    * Sitemap plugin
+    * Social cards and Twitter cards
+    * Comments powered by Isso Comments
 
 ## Linuxtreff St. Gallen
 
@@ -597,6 +593,6 @@ Add your site to the bottom of this list, highlighting any features that may ser
 - Source: https://github.com/PJaros/sg.linuxtreff.ch
 - Theme: Customized [Foundation-default-colours](https://github.com/getpelican/pelican-themes/tree/master/foundation-default-colours) → [Preview](https://pelicanthemes.com/foundation-default-colours/)
 - Features:
-  - Responsive site based on "Foundation 5"
-  - Embedded [OpenStreetMap](https://www.openstreetmap.org/) powered by [Leaflet](https://wiki.openstreetmap.org/wiki/Leaflet)
-  - Sticky footer (Footer is always at bottom of page, even on half-empty pages)
+  * Responsive site based on "Foundation 5"
+  * Embedded [OpenStreetMap](https://www.openstreetmap.org/) powered by [Leaflet](https://wiki.openstreetmap.org/wiki/Leaflet)
+  * Sticky footer (Footer is always at bottom of page, even on half-empty pages)
