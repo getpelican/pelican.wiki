@@ -284,7 +284,7 @@ Add your site to the bottom of this list, highlighting any features that may ser
 
 ## pythonclub.com.br
 
-- Site: pythonclub.com.br
+- Site: [pythonclub.com.br](https://pythonclub.com.br/)
 - Source: https://github.com/pythonclub/pythonclub.github.io
 - Theme: Custom based on http://purepelican.com/ theme
 - Features:
