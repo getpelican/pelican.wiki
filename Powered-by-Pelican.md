@@ -429,7 +429,7 @@ Add your site to the bottom of this list, highlighting any features that may ser
 
 ## Nairobi GNU/Linux Users Group
 
-- Website: https://nairobilug.or.ke/
+- Website: ~~https://nairobilug.or.ke/~~
 - Source: https://github.com/nairobilug/nairobilug.or.ke
 - Theme: [Alchemy ✨](https://github.com/nairobilug/pelican-alchemy)
 
