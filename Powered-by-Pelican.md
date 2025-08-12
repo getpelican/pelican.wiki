@@ -596,3 +596,12 @@ Add your site to the bottom of this list, highlighting any features that may ser
   * Responsive site based on "Foundation 5"
   * Embedded [OpenStreetMap](https://www.openstreetmap.org/) powered by [Leaflet](https://wiki.openstreetmap.org/wiki/Leaflet)
   * Sticky footer (Footer is always at bottom of page, even on half-empty pages)
+
+## KissYagni
+
+- Site: https://kissyagni.com/
+- Source: https://codeberg.org/KissYagni/KissYagni_blog
+- Theme: https://github.com/alexandrevicenzi/flex
+- Features:
+  * Latex math using [render-math plugin](https://github.com/pelican-plugins/render-math)
+  * Automatic deploy in [statichost.eu](https://www.statichost.eu/) when pushed on codeberg. See tutorial [here](https://www.arscyni.cc/file/codeberg.html).
