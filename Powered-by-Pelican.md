@@ -605,3 +605,10 @@ Add your site to the bottom of this list, highlighting any features that may ser
 - Features:
   * Latex math using [render-math plugin](https://github.com/pelican-plugins/render-math)
   * Automatic deploy in [statichost.eu](https://www.statichost.eu/) when pushed on codeberg. See tutorial [here](https://www.arscyni.cc/file/codeberg.html).
+
+## Epoc.fr
+
+- Site: https://epoc.fr/
+- Source: None yet
+- Theme: https://github.com/alexandrevicenzi/Flex with custom theme
+- Plugins: related posts, neighbors, SEO, sitemap, htmlmin, i18n-subsites, series
